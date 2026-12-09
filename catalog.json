@@ -75,7 +75,7 @@
       "name": "Zona",
       "description": "Популярный онлайн-кинотеатр с огромным каталогом фильмов, сериалов и возможностью выбора качества видео.",
       "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/mobi.zona.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/mobi.zona_v1080.apk",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/mobi.zona_v1079.apk",
       "version": "3.0.80 (1080)",
       "size": "29.3 MB",
       "category": "Фильмы и сериалы"
@@ -85,7 +85,7 @@
       "name": "Lift",
       "description": "Онлайн кинотеатр",
       "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/io.lift.app.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/io.lift.app_v43.apk",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/io.lift.app_v42.apk",
       "version": "0.2.52 (43)",
       "size": "21.5 MB",
       "category": "Фильмы и сериалы"
@@ -115,7 +115,7 @@
       "name": "NUM",
       "description": "Торрент-трекер и каталог раздач для Android TV с интеграцией TorrServe и Vimu/MX Player.",
       "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.yourok.num.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.yourok.num_v154.apk",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.yourok.num_v153.apk",
       "version": "1.0.154 (154)",
       "size": "17.0 MB",
       "category": "Фильмы и сериалы"
@@ -218,6 +218,16 @@
       "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.twicker.serialtrend_v1.apk",
       "version": "0.0.5a (1)",
       "size": "3.3 MB",
+      "category": "Другое"
+    },
+    {
+      "id": "limehd.ru.lite",
+      "name": "Лайт - Цифровое ТВ",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/limehd.ru.lite.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/limehd.ru.lite_v640.apk",
+      "version": "5.3.3 (640)",
+      "size": "72.3 MB",
       "category": "Другое"
     }
   ],
