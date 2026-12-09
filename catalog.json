@@ -51,16 +51,6 @@
       "category": "IPTV Плееры"
     },
     {
-      "id": "limehd.ru.lite",
-      "name": "Лайт - Цифровое ТВ",
-      "description": "Приложение для онлайн-просмотра более 300 российских телеканалов в высоком качестве.",
-      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/limehd.ru.lite.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/limehd.ru.lite_v999.apk",
-      "version": "5.2.1 (999)",
-      "size": "51.6 MB",
-      "category": "IPTV Плееры"
-    },
-    {
       "id": "com.drm_play.lite",
       "name": "DRM-Play Lite",
       "description": "Быстрый и легковесный плеер для просмотра IPTV плейлистов с поддержкой DRM-потоков.",
@@ -85,9 +75,9 @@
       "name": "Zona",
       "description": "Популярный онлайн-кинотеатр с огромным каталогом фильмов, сериалов и возможностью выбора качества видео.",
       "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/mobi.zona.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/mobi.zona_v1079.apk",
-      "version": "3.0.79 (1079)",
-      "size": "28.8 MB",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/mobi.zona_v1080.apk",
+      "version": "3.0.80 (1080)",
+      "size": "29.3 MB",
       "category": "Фильмы и сериалы"
     },
     {
@@ -95,9 +85,9 @@
       "name": "Lift",
       "description": "Онлайн кинотеатр",
       "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/io.lift.app.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/io.lift.app_v42.apk",
-      "version": "0.2.51 (42)",
-      "size": "21.2 MB",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/io.lift.app_v43.apk",
+      "version": "0.2.52 (43)",
+      "size": "21.5 MB",
       "category": "Фильмы и сериалы"
     },
     {
@@ -125,8 +115,8 @@
       "name": "NUM",
       "description": "Торрент-трекер и каталог раздач для Android TV с интеграцией TorrServe и Vimu/MX Player.",
       "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.yourok.num.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.yourok.num_v153.apk",
-      "version": "1.0.153 (153)",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.yourok.num_v154.apk",
+      "version": "1.0.154 (154)",
       "size": "17.0 MB",
       "category": "Фильмы и сериалы"
     },
@@ -191,16 +181,6 @@
       "category": "IPTV Плееры"
     },
     {
-      "id": "com.polzafre.polzafre",
-      "name": "Polza IPTV",
-      "description": "",
-      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.polzafre.polzafre.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.polzafre.polzafre_v35.apk",
-      "version": "1.0 (35)",
-      "size": "19.7 MB",
-      "category": "IPTV Плееры"
-    },
-    {
       "id": "com.tvshop.store.manager",
       "name": "TV SHOP Installer",
       "description": "",
@@ -208,16 +188,6 @@
       "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.tvshop.store.manager_v11.apk",
       "version": "9.2 (11)",
       "size": "1.8 MB",
-      "category": "Фильмы и сериалы"
-    },
-    {
-      "id": "com.google.android.tv.remote.service",
-      "name": "Android TV Remote Service",
-      "description": "",
-      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.google.android.tv.remote.service.png",
-      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.google.android.tv.remote.service_v95855506.apk",
-      "version": "6.4.746386949 (95855506)",
-      "size": "4.1 MB",
       "category": "Фильмы и сериалы"
     },
     {
@@ -238,6 +208,16 @@
       "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.jimdo.xakerd.season2hit_v2442.apk",
       "version": "2.4.4.2 (2442)",
       "size": "11.0 MB",
+      "category": "Другое"
+    },
+    {
+      "id": "ru.twicker.serialtrend",
+      "name": "SerialTrend",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.twicker.serialtrend.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.twicker.serialtrend_v1.apk",
+      "version": "0.0.5a (1)",
+      "size": "3.3 MB",
       "category": "Другое"
     }
   ],
