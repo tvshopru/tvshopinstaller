@@ -1,0 +1,257 @@
+{
+  "apps": [
+    {
+      "id": "com.vk.tv",
+      "name": "VK Видео",
+      "description": "Официальный клиент видеоплатформы ВКонтакте для Smart TV и Android TV. Фильмы, сериалы, шоу и трансляции.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.vk.tv.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.vk.tv_v67691.apk",
+      "version": "2.115 (67691)",
+      "size": "60.9 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "ru.rutube.app",
+      "name": "RUTUBE",
+      "description": "Официальное приложение видеохостинга RUTUBE для телевизоров и приставок на базе Android TV.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.rutube.app.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.rutube.app_v999999999.apk",
+      "version": "30.14.3.TV-general (999999999)",
+      "size": "31.0 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "io.github.romanvht.byedpi",
+      "name": "ByeByeDPI",
+      "description": "Локальный VPN-сервис для обхода ограничений провайдеров, ускорения работы YouTube и других заблокированных ресурсов.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/io.github.romanvht.byedpi.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/io.github.romanvht.byedpi_v1820.apk",
+      "version": "1.8.2 (1820)",
+      "size": "3.2 MB",
+      "category": "Утилиты"
+    },
+    {
+      "id": "com.google.android.youtube.tv",
+      "name": "YouTube",
+      "description": "Официальный клиент видеохостинга YouTube для платформы Android TV / Google TV.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.google.android.youtube.tv.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.google.android.youtube.tv_v802300320.apk",
+      "version": "8.02.300 (802300320)",
+      "size": "71.7 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "ar.tvplayer.tw",
+      "name": "TiviMate 2",
+      "description": "Многофункциональный IPTV-плеер для воспроизведения плейлистов M3U, поддержки EPG и архивов передач.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ar.tvplayer.tw.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ar.tvplayer.tw_v2151.apk",
+      "version": "2.1.5 (2151)",
+      "size": "9.6 MB",
+      "category": "IPTV Плееры"
+    },
+    {
+      "id": "limehd.ru.lite",
+      "name": "Лайт - Цифровое ТВ",
+      "description": "Приложение для онлайн-просмотра более 300 российских телеканалов в высоком качестве.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/limehd.ru.lite.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/limehd.ru.lite_v999.apk",
+      "version": "5.2.1 (999)",
+      "size": "51.6 MB",
+      "category": "IPTV Плееры"
+    },
+    {
+      "id": "com.drm_play.lite",
+      "name": "DRM-Play Lite",
+      "description": "Быстрый и легковесный плеер для просмотра IPTV плейлистов с поддержкой DRM-потоков.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.drm_play.lite.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.drm_play.lite_v36.apk",
+      "version": "1.56.2 (36)",
+      "size": "3.9 MB",
+      "category": "IPTV Плееры"
+    },
+    {
+      "id": "ru.yourok.torrserve",
+      "name": "TorrServe MatriX",
+      "description": "Утилита (клиент) для просмотра видео из торрентов в режиме онлайн на плеере без предварительной загрузки.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.yourok.torrserve.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.yourok.torrserve_v145.apk",
+      "version": "MatriX.145.Client (145)",
+      "size": "11.4 MB",
+      "category": "Утилиты"
+    },
+    {
+      "id": "mobi.zona",
+      "name": "Zona",
+      "description": "Популярный онлайн-кинотеатр с огромным каталогом фильмов, сериалов и возможностью выбора качества видео.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/mobi.zona.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/mobi.zona_v1079.apk",
+      "version": "3.0.79 (1079)",
+      "size": "28.8 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "io.lift.app",
+      "name": "Lift",
+      "description": "Онлайн кинотеатр",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/io.lift.app.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/io.lift.app_v42.apk",
+      "version": "0.2.51 (42)",
+      "size": "21.2 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "top.rootu.lampa",
+      "name": "LAMPA",
+      "description": "Медиапортал для онлайн-просмотра фильмов и сериалов через плагины, торренты и встроенные парсеры.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/top.rootu.lampa.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/top.rootu.lampa_v550.apk",
+      "version": "1.12.4 (550)",
+      "size": "11.2 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "top.rootu.prisma",
+      "name": "PRISMA",
+      "description": "Онлайн-кинотеатр и медиа-каталог для просмотра фильмов и сериалов на телевизоре.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/top.rootu.prisma.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/top.rootu.prisma_v109.apk",
+      "version": "1.4.1 (109)",
+      "size": "49.9 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "ru.yourok.num",
+      "name": "NUM",
+      "description": "Торрент-трекер и каталог раздач для Android TV с интеграцией TorrServe и Vimu/MX Player.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.yourok.num.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.yourok.num_v153.apk",
+      "version": "1.0.153 (153)",
+      "size": "17.0 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "ru.vk.store.tv",
+      "name": "RuStore",
+      "description": "Официальный российский магазин приложений для телевизоров и умных устройств на платформе Android TV.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.vk.store.tv.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.vk.store.tv_v1114003.apk",
+      "version": "1.114.0.3 (1114003)",
+      "size": "21.6 MB",
+      "category": "Утилиты"
+    },
+    {
+      "id": "com.suptv.app",
+      "name": "Техподдержка TV SHOP",
+      "description": "Сервисное приложение для связи с технической поддержкой и получения помощи по настройке устройств TV SHOP.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.suptv.app.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.suptv.app_v1.apk",
+      "version": "1.0 (1)",
+      "size": "6.8 MB",
+      "category": "Утилиты"
+    },
+    {
+      "id": "com.alphainventor.filemanager",
+      "name": "File Manager +",
+      "description": "Удобный и продвинутый файловый менеджер для Android TV с поддержкой облачных дисков и локальной сети.",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.alphainventor.filemanager.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.alphainventor.filemanager_v2103067.apk",
+      "version": "3.6.7 (2103067)",
+      "size": "22.1 MB",
+      "category": "Утилиты"
+    },
+    {
+      "id": "net.gtvbox.videoplayer",
+      "name": "Vimu Media Player",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/net.gtvbox.videoplayer.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/net.gtvbox.videoplayer_v1101.apk",
+      "version": "11.01 (1101)",
+      "size": "57.8 MB",
+      "category": "IPTV Плееры"
+    },
+    {
+      "id": "ru.tiardev.kinotrend",
+      "name": "KinoTrend",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/ru.tiardev.kinotrend.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/ru.tiardev.kinotrend_v238.apk",
+      "version": "2.3.8 (238)",
+      "size": "3.8 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "com.ottplay.ottplay",
+      "name": "Televizo",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.ottplay.ottplay.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.ottplay.ottplay_v350.apk",
+      "version": "1.9.4.0 (350)",
+      "size": "17.7 MB",
+      "category": "IPTV Плееры"
+    },
+    {
+      "id": "com.polzafre.polzafre",
+      "name": "Polza IPTV",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.polzafre.polzafre.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.polzafre.polzafre_v35.apk",
+      "version": "1.0 (35)",
+      "size": "19.7 MB",
+      "category": "IPTV Плееры"
+    },
+    {
+      "id": "com.tvshop.store.manager",
+      "name": "TV SHOP Installer",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.tvshop.store.manager.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.tvshop.store.manager_v11.apk",
+      "version": "9.2 (11)",
+      "size": "1.8 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "com.google.android.tv.remote.service",
+      "name": "Android TV Remote Service",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.google.android.tv.remote.service.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.google.android.tv.remote.service_v95855506.apk",
+      "version": "6.4.746386949 (95855506)",
+      "size": "4.1 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "com.retrogame.tv",
+      "name": "RetroGame TV",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.retrogame.tv.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.retrogame.tv_v4.apk",
+      "version": "1.0.2 (4)",
+      "size": "28.9 MB",
+      "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "com.jimdo.xakerd.season2hit",
+      "name": "SeasonHit",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.jimdo.xakerd.season2hit.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.jimdo.xakerd.season2hit_v2442.apk",
+      "version": "2.4.4.2 (2442)",
+      "size": "11.0 MB",
+      "category": "Другое"
+    }
+  ],
+  "categories": [
+    "Все",
+    "IPTV Плееры",
+    "Фильмы и сериалы",
+    "Утилиты",
+    "Браузеры",
+    "Лаунчеры",
+    "Бэкапы",
+    "Другое"
+  ],
+  "banners": [
+    "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/banners/banner.png"
+  ]
+}
