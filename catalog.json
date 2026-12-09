@@ -229,6 +229,16 @@
       "version": "1.0.2 (4)",
       "size": "28.9 MB",
       "category": "Фильмы и сериалы"
+    },
+    {
+      "id": "com.jimdo.xakerd.season2hit",
+      "name": "SeasonHit",
+      "description": "",
+      "iconUrl": "https://raw.githubusercontent.com/tvshopru/tvshopinstaller/main/icons/com.jimdo.xakerd.season2hit.png",
+      "downloadUrl": "https://github.com/tvshopru/tvshopinstaller/releases/download/catalog-apks/com.jimdo.xakerd.season2hit_v2442.apk",
+      "version": "2.4.4.2 (2442)",
+      "size": "11.0 MB",
+      "category": "Другое"
     }
   ],
   "categories": [
